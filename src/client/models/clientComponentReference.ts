@@ -1,5 +1,6 @@
-import { Client, ClientComponent } from "@/client";
+import type { Client } from "@/client";
 import type { Component } from "@/models";
+import type { ClientComponent } from "./clientComponent";
 
 export class ClientComponentReference {
     client: Client;
@@ -25,8 +26,6 @@ export class ClientComponentReference {
     encode(): Component {
         return this._rawComponent;
     }
-
-    //////
 
     public async fetchComponent(): Promise<ClientComponent> {
         return (await this.client.getComponent(this._rawComponent.id))!;

@@ -37,10 +37,12 @@
         "clean": "del-cli dist"
     },
     "dependencies": {
-        "@vladfrangu/async_event_emitter": "^2.4.7"
+        "@vladfrangu/async_event_emitter": "^2.4.7",
+        "ws": "^8.19.0"
     },
     "devDependencies": {
         "@types/node": "^25.0.9",
+        "@types/ws": "^8.18.1",
         "del-cli": "^7.0.0",
         "tsc-alias": "^1.8.16",
         "typescript": "^5.9.3"

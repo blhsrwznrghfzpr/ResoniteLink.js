@@ -1,5 +1,6 @@
 import type { Component, ResoniteLinkMember } from "@/models";
-import { Client, Base } from "@/client";
+import type { Client } from "@/client";
+import { Base } from "./base";
 
 export class ClientComponent extends Base {
     get id() {
@@ -32,10 +33,6 @@ export class ClientComponent extends Base {
         return this._rawComponent;
     }
 
-    //
-
-    // Setters
-
     public async setMember(name: string, value: ResoniteLinkMember) {
         const response = await this._wrapSuccess(this._setField("members", { [name]: value }));
 
@@ -52,7 +49,6 @@ export class ClientComponent extends Base {
         return s.then(() => ({ success: true })).catch(() => ({ success: false }));
     }
 
-    // Util
     private _setField<const T extends keyof Omit<Component, "id">>(property: T, value: Omit<Component, "id">[T]) {
         let data = {} as any;
         data[property] = value;

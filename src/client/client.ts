@@ -1,5 +1,6 @@
 import type { JsonDerivedType, OmitIdentity, OptionalOmitIdentity } from "@/utility";
 import { AsyncEventEmitter } from "@vladfrangu/async_event_emitter";
+import WebSocket from "ws";
 import { ClientComponent, ClientSlot } from "@/client";
 import type {
     AssetData,

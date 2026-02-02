@@ -1,5 +1,8 @@
-import { Client, Base, ClientComponent, ClientComponentReference } from "@/client";
 import type { Slot, float3, floatQ } from "@/models";
+import type { Client } from "@/client";
+import { Base } from "./base";
+import { ClientComponent } from "./clientComponent";
+import { ClientComponentReference } from "./clientComponentReference";
 import {
     createBool,
     createFloat3,

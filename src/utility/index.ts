@@ -1,4 +1,4 @@
 export * from "./modelBuilder";
 export * from "./primitiveBuilder";
-export * from "./typed-emitter";
+export type { default as TypedEventEmitter } from "./typed-emitter";
 export * from "./typing";

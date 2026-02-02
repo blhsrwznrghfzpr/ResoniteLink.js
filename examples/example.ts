@@ -1,7 +1,7 @@
 import { Client, createString, createReference, type Slot } from "../dist";
 
 const client = new Client({
-    port: 4340
+    port: 56795
 });
 
 client.on("connected", async () => {
